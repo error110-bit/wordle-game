@@ -1,0 +1,235 @@
+#game-board {
+  display: grid;
+  gap: 10px;
+  margin-top: 20px;
+  margin-bottom:40px;
+  width: 100%;
+  
+}
+
+.row {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 8px;
+}
+
+.tile {
+  width:100%;
+  aspect-ratio: 1/1;
+  border: 2px solid rgb(0, 0, 0);
+  display: flex;
+  align-items: center;
+  font-size: 30px;
+  font-weight: bold;
+  justify-content: center;
+  text-transform: uppercase;
+  border-radius: 5px;
+  border-width: 2px;
+  
+  
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content:flex-start;
+  background-color: #e0e0d599;
+  padding-top: 20px;
+  min-height: 100vh;
+  
+}
+ 
+header h1 {
+  font-size: 30px;
+  margin-top: 20px;
+  text-align: center;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+header p1 {
+  font-size: 25px;
+  font-style: italic;
+  text-align: center;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+header p2 {
+  font-size: 25px;
+  font-style: normal;
+  font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  color: #950f0f;
+}
+
+main p {
+  font-size: 18px;
+  font-weight: bold;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #950f0f;
+}
+
+.controls {
+  display: flex;
+  gap:10px;
+  margin-top: 20px;
+  width: 100%;
+  justify-content: center;
+}
+
+#guess-input {
+  flex: 1;
+  max-width: 200px;
+  padding: 8px;
+  font-size: 18px;
+  border-width: 1px;
+  text-align: center;
+  font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 16px;
+  font-weight: bold;
+  margin-left: 10px;
+  cursor: pointer;
+  background-color: #48b84c;
+  color: rgb(255, 255, 255);
+  border: none;
+  border-radius: 5px;
+}
+
+#message {
+  margin-top: 15px;
+  font-size: 20px;
+  font-weight: bold;
+  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+
+#restart-btn {
+  margin-top: 5px;
+}
+
+section.beginning {
+  min-height: 70vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding : 40px 20px;
+  text-align: center;
+}
+
+section.about {
+  min-height: 10vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  }
+
+section.me {
+  min-height: 10vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-left: 100px;
+ }
+
+.beginning {
+    color :#000000
+}
+
+.me h4 {
+  font-size: 15px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #df710a;
+  margin-bottom: 20px;
+}
+
+.me p {
+  font-size: 15px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #950f0f;
+}
+
+.me ul {
+  font-size: 15px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #950f0f;
+}
+
+.me h2 {
+  font-size: 25px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #160b1f;
+}
+.about p {
+  font-size: 15px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #950f0f;
+}
+
+.about h2 {
+  font-size: 25px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #22122f;
+}
+
+.about ul {
+  font-size: 15px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #950f0f;
+  list-style-type: square;
+  text-align : left;
+}
+
+.beginning h1 {
+  font-size: 45px;
+  font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  color: rgb(0, 0, 0);
+}
+
+.beginning p {
+  font-size: 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-style: italic;
+  color: #000000;
+}
+
+.beginning button {
+  padding: 12px 20px;
+  font-size: 16px;
+  background-color: #11c662;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #6aaa64;
+}
+
+@media (max-width: 480px) {
+  header h1 { font-size: 30px; }
+  header p { font-size: 18px; }
+
+  .tile { font-size: 22px; }
+
+  #guess-input { font-size: 14px; }
+
+  button {
+    font-size: 14px;
+    padding: 8px;
+  }
+
+  .beginning h1 { font-size: 40px; }
+  h2 { font-size: 24px; }
+  .beginning p { font-size: 16px; }
+}
+
+.logo{
+    width: 200px;
+    height: auto;
+}

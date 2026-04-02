@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WORDLE</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>WORDLE</h1>
+        <p1>5 letters. 6 chances. No pressure</p>
+        <p2 id="streak">Win Streak : 0 </p>
+    </header>
+
+    <main>
+
+       <div id="game-board"></div>
+
+       <div class="controls">
+        <input type="text" id="guess-input" maxlength="5" placeholder="Enter word" />
+        <button id = "submit-btn">Submit</button>
+       </div>   
+       
+       <p id="message"></p>
+       
+
+       <button id="restart-btn">Restart</button>
+
+    </main>
+ 
+    
+    <script src="words.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
